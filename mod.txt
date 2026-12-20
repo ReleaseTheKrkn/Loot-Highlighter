@@ -1,0 +1,22 @@
+{
+    "name": "Loot Highlighter",
+    "description": "Puts a marker on nearby loot you can bag and secure, with an option to show all loot on the map.",
+    "author": "Kraken",
+    "version": "1.0",
+    "blt_version": 2,
+    "image": "images/loot_highlighter_icon.png",
+    "hooks": [
+        {
+            "hook_id": "lib/managers/hudmanagerpd2",
+            "script_path": "lua/hud.lua"
+        },
+        {
+            "hook_id": "lib/setups/gamesetup",
+            "script_path": "lua/update.lua"
+        },
+        {
+            "hook_id": "lib/managers/menumanager",
+            "script_path": "lua/menu.lua"
+        }
+    ]
+}

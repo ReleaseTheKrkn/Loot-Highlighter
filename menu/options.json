@@ -1,0 +1,115 @@
+{
+    "menu_id": "loot_highlighter_options",
+    "parent_menu_id": "blt_options",
+    "title": "loot_highlighter_menu_title",
+    "description": "loot_highlighter_menu_desc",
+    "items": [
+        {
+            "type": "multiple_choice",
+            "id": "loot_highlighter_color_mode",
+            "title": "loot_highlighter_color_mode_title",
+            "description": "loot_highlighter_color_mode_desc",
+            "callback": "LootHighlighterSetColorMode",
+            "value": "marker_color_mode",
+            "default_value": "hud",
+            "items": [
+                "loot_highlighter_color_mode_hud",
+                "loot_highlighter_color_mode_custom"
+            ],
+            "item_values": [
+                "hud",
+                "custom"
+            ],
+            "localized_items": true,
+            "priority": 70
+        },
+        {
+            "type": "slider",
+            "id": "loot_highlighter_color_red",
+            "title": "loot_highlighter_color_red_title",
+            "description": "loot_highlighter_color_red_desc",
+            "callback": "LootHighlighterSetRed",
+            "value": "marker_color_red",
+            "default_value": 255,
+            "min": 0,
+            "max": 255,
+            "step": 1,
+            "show_value": true,
+            "display_precision": 0,
+            "priority": 60
+        },
+        {
+            "type": "slider",
+            "id": "loot_highlighter_color_green",
+            "title": "loot_highlighter_color_green_title",
+            "description": "loot_highlighter_color_green_desc",
+            "callback": "LootHighlighterSetGreen",
+            "value": "marker_color_green",
+            "default_value": 128,
+            "min": 0,
+            "max": 255,
+            "step": 1,
+            "show_value": true,
+            "display_precision": 0,
+            "priority": 50
+        },
+        {
+            "type": "slider",
+            "id": "loot_highlighter_color_blue",
+            "title": "loot_highlighter_color_blue_title",
+            "description": "loot_highlighter_color_blue_desc",
+            "callback": "LootHighlighterSetBlue",
+            "value": "marker_color_blue",
+            "default_value": 0,
+            "min": 0,
+            "max": 255,
+            "step": 1,
+            "show_value": true,
+            "display_precision": 0,
+            "priority": 40
+        },
+        {
+            "type": "divider",
+            "size": 16,
+            "priority": 35
+        },
+        {
+            "type": "slider",
+            "id": "loot_highlighter_proximity_distance",
+            "title": "loot_highlighter_proximity_distance_title",
+            "description": "loot_highlighter_proximity_distance_desc",
+            "callback": "LootHighlighterSetProximityDistance",
+            "value": "proximity_distance",
+            "default_value": 10,
+            "min": 2,
+            "max": 50,
+            "step": 1,
+            "show_value": true,
+            "display_precision": 0,
+            "priority": 30
+        },
+        {
+            "type": "toggle",
+            "id": "loot_highlighter_show_all_loot",
+            "title": "loot_highlighter_show_all_loot_title",
+            "description": "loot_highlighter_show_all_loot_desc",
+            "callback": "LootHighlighterSetShowAllLoot",
+            "value": "show_all_loot",
+            "default_value": false,
+            "priority": 20
+        },
+        {
+            "type": "divider",
+            "size": 16,
+            "priority": 18
+        },
+        {
+            "type": "button",
+            "id": "loot_highlighter_reset",
+            "title": "loot_highlighter_reset_title",
+            "description": "loot_highlighter_reset_desc",
+            "callback": "LootHighlighterResetSettings",
+            "priority": 16
+        }
+    ]
+}
